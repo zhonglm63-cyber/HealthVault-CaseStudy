@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light;
+
+  --color-background: #f7f7f4;
+  --color-surface: #fcfcfa;
+  --color-text-primary: #252624;
+  --color-text-secondary: #5f625e;
+  --color-text-tertiary: #858984;
+  --color-border: #dcddd8;
+
+  --color-accent-blue: #68899a;
+  --color-accent-blue-soft: #e2ebef;
+  --color-accent-teal: #4f7f7b;
+  --color-accent-teal-soft: #dbe9e6;
+  --color-accent-apricot: #b07e55;
+  --color-accent-apricot-soft: #efdfcf;
+  --color-accent-lavender: #817694;
+  --color-accent-lavender-soft: #e7e3ed;
+  --color-accent-sage: #73836d;
+  --color-accent-sage-soft: #e2e8df;
+  --color-accent-border: #b8c4be;
+  --color-accent-text: #405d5a;
+  --color-accent-hover: #cfdfdb;
+  --color-colored-surface: #f0f3ef;
+
+  --color-accent-core: var(--color-accent-blue);
+  --color-accent-core-soft: var(--color-accent-blue-soft);
+  --color-accent-mvp: var(--color-accent-teal);
+  --color-accent-mvp-soft: var(--color-accent-teal-soft);
+  --color-accent-future: var(--color-accent-lavender);
+  --color-accent-future-soft: var(--color-accent-lavender-soft);
+  --color-accent: var(--color-accent-mvp);
+  --color-accent-soft: var(--color-accent-mvp-soft);
+
+  --color-scenario-core-background: var(--color-accent-apricot-soft);
+  --color-scenario-core-background-hover: #e8d3bd;
+  --color-scenario-core-border: #c49b76;
+  --color-scenario-core-text: #6d513b;
+  --color-scenario-mvp-background: var(--color-accent-teal-soft);
+  --color-scenario-mvp-background-hover: var(--color-accent-hover);
+  --color-scenario-mvp-border: #82aaa4;
+  --color-scenario-mvp-text: var(--color-accent-text);
+  --color-scenario-future-background: var(--color-accent-lavender-soft);
+  --color-scenario-future-background-hover: #ddd7e8;
+  --color-scenario-future-border: #a59abb;
+  --color-scenario-future-text: #625a77;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --radius-small: 0.375rem;
+  --radius-medium: 0.75rem;
+  --radius-large: 1rem;
+
+  --content-width: 78rem;
+  --header-height: 4.5rem;
+
+  --font-family-sans: "Avenir Next", Avenir, "Helvetica Neue", Arial,
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: clamp(2rem, 4vw, 3.5rem);
+
+  --line-height-tight: 1.15;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.7;
+
+  --transition-fast: 160ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-duration-fast: 220ms;
+  --motion-duration-reveal: 480ms;
+  --motion-duration-flow: 620ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance-reveal: 1.125rem;
+  --motion-stagger: 110ms;
+}
+
+@media (max-width: 47.999rem) {
+  :root {
+    --header-height: 6.75rem;
+    --space-9: 4rem;
+    --space-10: 5rem;
+  }
+}
